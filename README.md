@@ -49,7 +49,7 @@
 ## 🚀 Installation
 
 ### Prerequisites
-- Python 3.8+  
+- Python 3.13.5 (recommended) (3.8+)
 - Administrative/root privileges (for raw socket operations)  
 - Supported OS: Windows, Linux, macOS  
 
