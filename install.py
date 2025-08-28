@@ -191,18 +191,18 @@ def create_windows_shortcut():
         from win32com.client import Dispatch
         
         desktop = winshell.desktop()
-        shortcut_path = os.path.join(desktop, "MITM_0x.lnk")
+        shortcut_path = os.path.join(desktop, "SiLENTLESS.lnk")
         
         target = sys.executable
         wDir = os.getcwd()
-        script_path = os.path.join(wDir, "mitmforge_ultimate.py")
+        script_path = os.path.join(wDir, "main.py")
         
         shell = Dispatch('WScript.Shell')
         shortcut = shell.CreateShortCut(shortcut_path)
         shortcut.Targetpath = target
         shortcut.Arguments = f'"{script_path}"'
         shortcut.WorkingDirectory = wDir
-        shortcut.Description = "MITM_0x - Advanced Network Toolkit"
+        shortcut.Description = "SiLENTLESS - Advanced Man-in-the-Middle Attack Framework"
         shortcut.save()
         
         print("[+] Desktop shortcut created successfully")
