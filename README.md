@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/abc123-def456-ghi789" alt="SiLENTLESS Logo" width="200">
+  <img src="assets/main-interface-preview.png" alt="SiLENTLESS Logo" width="200">
+  <img src="assets/packet-analysis-view.png" alt="SiLENTLESS Logo" width="200">
+  <img src="assets/network-scan-results.png" alt="SiLENTLESS Logo" width="200">
 </p>
 
 # SiLENTLESS - Network Packet Analysis
@@ -53,7 +55,7 @@
 
 ### Installation Steps
 ```bash
-git clone https://github.com/yourusername/SiLENTLESS.git
-cd SiLENTLESS
+git clone https://github.com/fzer0x/SiLENTLESS---Network-Packet-Analysis.git
+cd SiLENTLESS---Network-Packet-Analysis
 pip install -r requirements.txt
-python silentless.py
+python main.py
